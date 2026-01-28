@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <title>Quiz de perguntas sobre boxe</title>
+        <meta name="description" content="Um quiz interativo para testar seus conhecimentos">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body> 
+        <header>
+            <h1>Quiz Interativo sobre Boxe</h1>
+            <p>Teste seus conhecimentos em boxe e veja qual pontuação você consegue fazer!</p>
+        </header>
+        <main>
+            <!--Introdução-->
+            <section>
+                <h2>Sobre esse quiz</h2>
+                <p><strong>Este quiz </strong>foi desenvolvido para testar seus conhecimentos em boxe, como <em>lutadores famosos</em>, conceitos básicos e mais</p>
+                <p>Você encontrará diferentes tipos de perguntas, incluindo múltipla escolha, texto, e perguntas de data. <br>Desafie-se com este quiz!</p>
+                <p>Você poderá encontrar alguns acrónimos como <abbr title="Conselho Mundial de Boxe">WBC</abbr> e <abbr title="World Boxing Association">WBA</abbr>, que podem aparecer no quiz</p>
+
+            </section>
+            <!--Pergunta 1: múltipla escolha-->
+            <section>
+                <h2>Pergunta 1: Quem foi o famoso lutador conhecido como Iron Mike</h2>
+                <form>
+                    <input type="radio" value="Saul Alvarez" id="p1a" name="pergunta1">
+                    <label for="p1a">Saul Alvarez</label><br>
+                    <input type="radio" value="Mike Tyson" id="p1b" name="pergunta1">
+                    <label for="p1b">Mike Tyson</label><br>
+                    <input type="radio" value="Manny Pacquiao" id="p1c" name="pergunta1">
+                    <label for="p1c">Manny Pacquiao</label><br>
+                    <input type="radio" value="Muhammad Ali" id="p1d" name="pergunta1">
+                    <label for="p1d">Muhammad Ali</label><br>
+                </form>
+            </section>
+            <!--Pergunta 2: texto-->
+            <section>
+                <h2>Pergunta 2:Qual é o golpe mais fundamental no boxe, geralmente usado para medir a distância e iniciar combinações?</h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta..."> 
+                </form>
+            </section>
+            <!--Pergunta 3: senha-->
+            <section>
+                <h2>Pergunta 3:Escreva um exemplo de senha forte que um boxeador tem que ter</h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite uma senha...">
+                </form>
+            </section>
+            <!--Pergunta 4: data-->
+            <section>
+                <h2>Pergunta 4: Em que data Mike Tyson ganhou seu cinturão de peso-pesado?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--Pergunta 5: Seleção Múltipla-->
+            <section>
+                <h2>Pergunta 5: No boxe profissional, qual é a duração padrão de um assalto (round) masculino amador e profissional?</h2>
+                <form>
+                    <input type="checkbox" id="p5a" name="pergunta5" value="1 Minuto">
+                    <label for="p5a">1 Minuto</label><br>
+                    <input type="checkbox" id="p5b" name="pergunta5" value="2 minutos">
+                    <label for="p5b">2 Minutos</label><br>
+                    <input type="checkbox" id="p5c" name="pergunta5" value="3 Minutos">
+                    <label for="p5c">3 Minutos</label><br>
+                    <input type="checkbox" id="p5d" name="pergunta5" value="5 minutos">
+                    <label for="p5d">5 minutos</label><br>
+                </form>
+            </section>
+            <!--Pergunta 6: Upload de arquivo-->
+            <section>
+                <h2>Pergunta 6: Faça o upload de um arquivo contendo uma imagem de um pugilista</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6">
+                </form>
+            </section>
+            <!--Pergunta 7: menu suspenso-->
+            <section>
+                <h2>Perugnta 7: O que significa a sigla TKO no resultado de um combate?</h2>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value="Total Knockout">Total Knockout</option>
+                        <option value="Temporary Knockout">Temporary Knockout</option>
+                        <option value="Technical Knockout">Technical Knockout</option>
+                    </select>
+                </form>
+            </section>
+            <!--Pergunta 8: adicionar imagem-->
+            <section>
+                <h2>Pergunta 8: Quem é o lutador que está na imagem abaixo?</h2>
+                <figure>
+                    <img src="./assets/canelo.jpg" alt="Imagem de um lutador famoso"><br>
+                    <figcaption>Figuta 1: Imagem de um lutador famoso</figcaption>
+                </figure>
+                <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta...">
+            </section>
+            <!--Tabela de Pontuação-->
+            <section>
+                <h2>Tabela de Pontuação</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Pontuação</th>
+                            <th>Avaliação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desista! Cada tentativa é uma oportunidade de você aprender</td>
+                        </tr>
+                        <tr>
+                            <td>3-4</td>
+                            <td>Você ainda precisa melhorar. Que tal estudar mais sobre programação</td>
+                        </tr>
+                        <tr>
+                            <td>5-7</td>
+                            <td>Bom! Seu conhecimento de programação está satisfatório</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Perfeito! Você esta muito bem informado em programação</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Boa sorte na próxima! Estude mais para melhorar</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--Lista de Respostas-->
+            <section>
+                <h2>Verifique suas Respostas</h2>
+                <details>
+                    <summary>Clique aqui para ler as respostas</summary>
+                    <ol>
+                        <li>Mike Tyson</li>
+                        <li>Jab</li>
+                        <li>MorderOrelh@...</li>
+                        <li>22/novembro/1986</li>
+                        <li>3 Minutos, 2 Minutos</li>
+                        <li>Arquivo deve ser de um pugilista e ter extensão .PNG</li>
+                        <li>Technical Knockout</li>
+                        <li>Saul "Canelo" Alvarez</li>
+                    </ol>
+                </details>
+            </section>
+            <!--Formulário de feedback-->
+            <section>
+                <h2>Nos dê o seu FeedBack</h2>
+                <form>
+                    <fieldset>
+                        <legend>Informações de contato</legend>
+                        <label for="nome">Nome:</label>
+                        <input type="text" name="nome" id="name"><br>
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email"><br>
+                        <label for="comentarios">Comentários</label> <br>
+                        <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Digite seu comentário..."></textarea><br>
+                        <button onclick="alert('FeedBack enviado')">Envie o FeedBack</button>
+                    </fieldset>    
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p class="paragrafo-footer">&copy Quiz de programadores. Todos os direitos reservados.</p>
+            <p class="paragrafo-footer">Para conhecer outros quizes <a href="https://google.com" target="_blank">clique aqui</a></p>
+            <p class="paragrafo-footer">Para conhcer sobre mim <a href="http://127.0.0.1:5500/paginaproduto.html" target="_blank">clique aqui</a></p>
+        </footer>
+    </body>
+
+</html>

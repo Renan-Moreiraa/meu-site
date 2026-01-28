@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #898a8e;
+    font-family: "Cabin", sans-serif;
+    padding: 0rem;
+    font-weight: 400;
+}
+
+header {
+    text-align: center;
+    background-color: #254bd4;
+}
+
+main {
+    text-align: center;
+}
